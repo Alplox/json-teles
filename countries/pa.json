@@ -7,8 +7,10 @@
       "logo": "https://graph.facebook.com/alvaroalvaradoc/picture?width=800&height=800",
       "signals": [],
       "youtube": "UC4RoqlERckC4gIhLEGb9Jjw",
-      "last_youtube_livestreams": [],
-      "last_checked": "2026-12-05T14:46:20.704Z",
+      "last_youtube_livestreams": [
+        "HyvKbYTt__I"
+      ],
+      "last_checked": "2026-12-12T22:23:03.508Z",
       "twitch": null,
       "website": "https://www.youtube.com/channel/UC4RoqlERckC4gIhLEGb9Jjw",
       "category": "news"
@@ -20,9 +22,9 @@
       "signals": [],
       "youtube": "UCDPbA7nEEmzhRb5NnItyKag",
       "last_youtube_livestreams": [
-        "zKTo8cmmukI"
+        "K3jBkNOz86g"
       ],
-      "last_checked": "2026-12-05T14:46:20.704Z",
+      "last_checked": "2026-12-12T22:23:03.508Z",
       "twitch": "circulotv",
       "website": "https://www.youtube.com/channel/UCDPbA7nEEmzhRb5NnItyKag",
       "category": "news"
@@ -34,7 +36,7 @@
       "signals": [],
       "youtube": "UCH70iZotY9DHPZA_XCJbXGQ",
       "last_youtube_livestreams": [],
-      "last_checked": "2026-12-05T14:46:31.245Z",
+      "last_checked": "2026-12-12T22:23:16.457Z",
       "twitch": null,
       "website": "https://www.youtube.com/channel/UCH70iZotY9DHPZA_XCJbXGQ",
       "category": "news"
@@ -48,7 +50,7 @@
       "last_youtube_livestreams": [
         "Jvz-kdLEmfE"
       ],
-      "last_checked": "2026-12-05T14:46:31.245Z",
+      "last_checked": "2026-12-12T22:23:16.458Z",
       "twitch": null,
       "website": "https://www.telemetro.com/endirecto",
       "category": "news"
@@ -60,9 +62,9 @@
       "signals": [],
       "youtube": "UCm-EJjdw2bKskUFF5YyWYog",
       "last_youtube_livestreams": [
-        "DQ_fhlwD1Sg"
+        "0MrJ_fSSEpg"
       ],
-      "last_checked": "2026-12-05T14:46:31.245Z",
+      "last_checked": "2026-12-12T22:23:16.458Z",
       "twitch": null,
       "website": "https://www.telemetro.com/endirecto",
       "category": "general"
