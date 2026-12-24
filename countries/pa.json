@@ -7,10 +7,8 @@
       "logo": "https://graph.facebook.com/alvaroalvaradoc/picture?width=800&height=800",
       "signals": [],
       "youtube": "UC4RoqlERckC4gIhLEGb9Jjw",
-      "last_youtube_livestreams": [
-        "HyvKbYTt__I"
-      ],
-      "last_checked": "2026-12-12T22:23:03.508Z",
+      "last_youtube_livestreams": [],
+      "last_checked": "2026-12-24T18:00:07.917Z",
       "twitch": null,
       "website": "https://www.youtube.com/channel/UC4RoqlERckC4gIhLEGb9Jjw",
       "category": "news"
@@ -21,10 +19,8 @@
       "logo": "https://graph.facebook.com/elcirculotv1/picture?width=800&height=800",
       "signals": [],
       "youtube": "UCDPbA7nEEmzhRb5NnItyKag",
-      "last_youtube_livestreams": [
-        "K3jBkNOz86g"
-      ],
-      "last_checked": "2026-12-12T22:23:03.508Z",
+      "last_youtube_livestreams": [],
+      "last_checked": "2026-12-24T18:00:07.917Z",
       "twitch": "circulotv",
       "website": "https://www.youtube.com/channel/UCDPbA7nEEmzhRb5NnItyKag",
       "category": "news"
@@ -36,7 +32,7 @@
       "signals": [],
       "youtube": "UCH70iZotY9DHPZA_XCJbXGQ",
       "last_youtube_livestreams": [],
-      "last_checked": "2026-12-12T22:23:16.457Z",
+      "last_checked": "2026-12-24T18:00:21.446Z",
       "twitch": null,
       "website": "https://www.youtube.com/channel/UCH70iZotY9DHPZA_XCJbXGQ",
       "category": "news"
@@ -48,9 +44,10 @@
       "signals": [],
       "youtube": "UCeFTJ001tE38wOXKgPvK1XQ",
       "last_youtube_livestreams": [
-        "Jvz-kdLEmfE"
+        "Oz6Ewjpizfc",
+        "BfxJETtcObk"
       ],
-      "last_checked": "2026-12-12T22:23:16.458Z",
+      "last_checked": "2026-12-24T18:00:21.446Z",
       "twitch": null,
       "website": "https://www.telemetro.com/endirecto",
       "category": "news"
@@ -62,9 +59,9 @@
       "signals": [],
       "youtube": "UCm-EJjdw2bKskUFF5YyWYog",
       "last_youtube_livestreams": [
-        "0MrJ_fSSEpg"
+        "WlOjQL2u_vY"
       ],
-      "last_checked": "2026-12-12T22:23:16.458Z",
+      "last_checked": "2026-12-24T18:00:21.446Z",
       "twitch": null,
       "website": "https://www.telemetro.com/endirecto",
       "category": "general"

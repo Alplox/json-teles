@@ -7,10 +7,8 @@
       "logo": "https://graph.facebook.com/bradoradio/picture?width=800&height=800",
       "signals": [],
       "youtube": "UCBtpKi29d2LQTYJWTKPHAvg",
-      "last_youtube_livestreams": [
-        "FAotHxCCDqs"
-      ],
-      "last_checked": "2026-12-12T22:19:29.606Z",
+      "last_youtube_livestreams": [],
+      "last_checked": "2026-12-24T17:56:30.863Z",
       "twitch": null,
       "website": "https://www.bradojornal.com/",
       "category": "music"
@@ -22,9 +20,10 @@
       "signals": [],
       "youtube": "UCRC3upGcj_decdPi7JXT7Bg",
       "last_youtube_livestreams": [
+        "JwmJcXchmnI",
         "hAEXNkLjH_s"
       ],
-      "last_checked": "2026-12-12T22:19:29.606Z",
+      "last_checked": "2026-12-24T17:56:30.863Z",
       "twitch": null,
       "website": "https://gauchazh.clicrbs.com.br/",
       "category": "news"
@@ -36,10 +35,9 @@
       "signals": [],
       "youtube": "UCuiLR4p6wQ3xLEm15pEn1Xw",
       "last_youtube_livestreams": [
-        "Vac5PqumZ4w",
-        "KPQ_q-S1zIc"
+        "5GzuPSfyMTc"
       ],
-      "last_checked": "2026-12-12T22:19:29.606Z",
+      "last_checked": "2026-12-24T17:56:30.863Z",
       "twitch": null,
       "website": "https://www.youtube.com/channel/UCuiLR4p6wQ3xLEm15pEn1Xw",
       "category": "news"
@@ -51,10 +49,10 @@
       "signals": [],
       "youtube": "UCubxEhRi56_V4_eTzzcFwkA",
       "last_youtube_livestreams": [
-        "8cYOCqSjAJM",
+        "3M_QVu7CbE0",
         "cAPD4i7mBNc"
       ],
-      "last_checked": "2026-12-12T22:19:29.606Z",
+      "last_checked": "2026-12-24T17:56:30.863Z",
       "twitch": null,
       "website": "https://tv.redebrasiloficial.com.br/",
       "category": "news"
@@ -66,9 +64,9 @@
       "signals": [],
       "youtube": "UCRuy5PigeeBuecKnwqhM4yg",
       "last_youtube_livestreams": [
-        "-QX6CAuYnIg"
+        "bOvt7p2iNCU"
       ],
-      "last_checked": "2026-12-12T22:19:41.016Z",
+      "last_checked": "2026-12-24T17:56:40.677Z",
       "twitch": null,
       "website": "https://www.brasil247.com/",
       "category": "news"
@@ -79,8 +77,10 @@
       "logo": "https://i.imgur.com/FSnGAaZ.png",
       "signals": [],
       "youtube": "UCJ4uxK_mo6gNoqk9cyvgWkw",
-      "last_youtube_livestreams": [],
-      "last_checked": "2026-12-12T22:19:41.016Z",
+      "last_youtube_livestreams": [
+        "Frn0YZ4w9PM"
+      ],
+      "last_checked": "2026-12-24T17:56:40.678Z",
       "twitch": null,
       "website": "https://tvcorreio.com.br/",
       "category": "news"
@@ -92,9 +92,9 @@
       "signals": [],
       "youtube": "UC3sMBA3BdnsKSVI0WB9yVWQ",
       "last_youtube_livestreams": [
-        "V9MCDqXVorI"
+        "HAg3zcjRMAY"
       ],
-      "last_checked": "2026-12-12T22:19:41.016Z",
+      "last_checked": "2026-12-24T17:56:40.678Z",
       "twitch": null,
       "website": "https://revistaforum.com.br/",
       "category": "news"
@@ -106,9 +106,9 @@
       "signals": [],
       "youtube": "UCVFbXI6Gu8U2f9Gjtxw4A-Q",
       "last_youtube_livestreams": [
-        "Ai60QKN_93w"
+        "fQYDFE7REJ4"
       ],
-      "last_checked": "2026-12-12T22:19:41.016Z",
+      "last_checked": "2026-12-24T17:56:40.678Z",
       "twitch": null,
       "website": "https://www.uol.com.br/",
       "category": "news"
