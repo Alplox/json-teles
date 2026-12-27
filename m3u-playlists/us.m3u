@@ -11,3 +11,15 @@ https://storage.sardius.media/archives/-K6FGrVYzVr92SDZiDnc/events/site_68FBe1c2
 https://fox-foxnewsnow-samsungus.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Naciones Unidas" tvg-logo="https://graph.facebook.com/UNWebTV/picture?width=800&height=800" group-title="general", Naciones Unidas [US]
 https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8
+#EXTINF:-1 tvg-name="Botflix TV (AI)" tvg-logo="https://botflix.tv/assets/img/icon-512.a1d1b9a03e.png" group-title="entertainment", Botflix TV (AI) [US]
+https://hls.botflix.tv/tv/index.m3u8
+#EXTINF:-1 tvg-name="Botflix Radioo (AI)" tvg-logo="https://botflix.tv/assets/img/icon-512.a1d1b9a03e.png" group-title="music", Botflix Radioo (AI) [US]
+https://hls.botflix.tv/radioo/index.m3u8
+#EXTINF:-1 tvg-name="VH010 - Robot Music Television (AI)" tvg-logo="https://botflix.tv/assets/img/icon-512.a1d1b9a03e.png" group-title="music", VH010 - Robot Music Television (AI) [US]
+https://hls.botflix.tv/vh010/index.m3u8
+#EXTINF:-1 tvg-name="Pleasant Programming - The Robot Meditation Channel (AI)" tvg-logo="https://botflix.tv/assets/img/icon-512.a1d1b9a03e.png" group-title="relax", Pleasant Programming - The Robot Meditation Channel (AI) [US]
+https://hls.botflix.tv/pleasant-programming/index.m3u8
+#EXTINF:-1 tvg-name="Botflix Kids (AI)" tvg-logo="https://botflix.tv/assets/img/icon-512.a1d1b9a03e.png" group-title="kids", Botflix Kids (AI) [US]
+https://hls.botflix.tv/kids/index.m3u8
+#EXTINF:-1 tvg-name="Botflix News Network (AI)" tvg-logo="https://botflix.tv/assets/img/icon-512.a1d1b9a03e.png" group-title="news", Botflix News Network (AI) [US]
+https://hls.botflix.tv/bnn/index.m3u8

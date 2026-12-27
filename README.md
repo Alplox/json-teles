@@ -191,7 +191,7 @@ Total channels available. M3U version may contain fewer channels.
 (click to expand)
 
 <!-- START:CHANNEL_COUNT -->
-Total: 536 channels from 43 countries
+Total: 542 channels from 43 countries
 
 <!-- END:CHANNEL_COUNT -->
 
@@ -816,6 +816,10 @@ Total: 536 channels from 43 countries
 - [Bloomberg QuickTake](https://www.bloomberg.com/Quicktake) (news)
 - [Bloomberg US](https://www.bloomberg.com/) (news)
 - [Blue Origin](https://www.blueorigin.com/) (science)
+- [Botflix Kids (AI)](https://botflixkids.com/) (kids)
+- [Botflix News Network (AI)](https://botflix.tv/watch/bnn) (news)
+- [Botflix Radioo (AI)](https://botflix.tv/watch/radioo) (music)
+- [Botflix TV (AI)](https://botflix.tv/watch/tv) (entertainment)
 - [Bryant Park NYC](https://bryantpark.org/) (outdoor)
 - [Castro Street Cam 1](https://www.youtube.com/channel/UCoFUleuZUyRUVDjO4JcCSTQ) (outdoor)
 - [Castro Street Cam 2](https://www.youtube.com/channel/UClSdxxEoPbpZHrujhfQcdow) (outdoor)
@@ -834,6 +838,7 @@ Total: 536 channels from 43 countries
 - [NASA Live](https://www.nasa.gov/) (science)
 - [NBC News](https://www.nbcnews.com/) (news)
 - [Newsmax](https://www.newsmax.com/) (news)
+- [Pleasant Programming - The Robot Meditation Channel (AI)](https://botflix.tv/watch/pleasant) (relax)
 - [St. George Tower](https://stgeorgetower.com/) (outdoor)
 - [Source Global News](https://sourceglobalnews.com/) (news)
 - [SpaceX](https://www.spacex.com/) (science)
@@ -841,6 +846,7 @@ Total: 536 channels from 43 countries
 - [The Game Awards](https://thegameawards.com/) (entertainment)
 - [Times Square Live 4K](https://www.earthcam.net/) (outdoor)
 - [USA TODAY](https://www.usatoday.com/) (news)
+- [VH010 - Robot Music Television (AI)](https://botflix.tv/watch/vh010) (music)
 - [Virgin Galactic](https://www.virgingalactic.com/) (science)
 - [WPLG Local 10](https://www.youtube.com/channel/UCgVZ0mrM3liHNhRYC5Mchgg) (news)
 
@@ -908,6 +914,7 @@ Total: 536 channels from 43 countries
 
 ### 📂 Entertainment
 
+- [Botflix TV (AI)](https://botflix.tv/watch/tv) (Estados Unidos)
 - [Crtv Chile](https://crtvchile.cl/senal-en-vivo/) (Chile)
 - [El Bananero](https://elbananero.com) (Estados Unidos)
 - [GELATINA](https://www.youtube.com/channel/UCWSfXECGo1qK_H7SXRaUSMg) (Argentina)
@@ -1038,6 +1045,7 @@ Total: 536 channels from 43 countries
 
 ### 📂 Kids
 
+- [Botflix Kids (AI)](https://botflixkids.com/) (Estados Unidos)
 - [Cartoon Network LA](https://www.youtube.com/channel/UCQySZQ6rrgJXRuonMwIIGMA) (Unknown Country)
 - [Disney XD](https://www.youtube.com/channel/UCktaw9L-f65LzUUdjmCFkbQ) (Unknown Country)
 - [Nickelodeon en Español](https://www.youtube.com/channel/UCNeq3Obf4zOv5rhORI8Vz5g) (Unknown Country)
@@ -1068,6 +1076,7 @@ Total: 536 channels from 43 countries
 - [Amor Musica](https://www.youtube.com/channel/UCR30r2JHz2eqQlutmPzWfhw) (Unknown Country)
 - [Best of Mix - Radios en Vivo](https://www.youtube.com/channel/UCSx0CKSPK_jUE2REJtgHIPA) (Unknown Country)
 - [BGM Totoro Studio](https://www.youtube.com/channel/UCdg_xadHqcIT40t-rgwuSZg) (Unknown Country)
+- [Botflix Radioo (AI)](https://botflix.tv/watch/radioo) (Estados Unidos)
 - [BRADO](https://www.bradojornal.com/) (Brasil)
 - [Buenisima Radio Tv](https://www.youtube.com/channel/UCk20PydKzK3giq80G4mqSeg) (Colombia)
 - [Cafe Music BGM channel](https://www.youtube.com/channel/UCJhjE7wbdYAae1G25m0tHAA) (Unknown Country)
@@ -1158,6 +1167,7 @@ Total: 536 channels from 43 countries
 - [Radio Universo](https://www.universo.cl/) (Chile)
 - [Urbana Play 104.3 FM](https://urbanaplayfm.com/) (Argentina)
 - [VTV RADIO 99.5 FM](https://www.atom.bio/vtvradio_) (Venezuela)
+- [VH010 - Robot Music Television (AI)](https://botflix.tv/watch/vh010) (Estados Unidos)
 - [Vía X](https://canalviax.com/) (Chile)
 - [Venezuela News Radio](https://venezuela-news.com/radio/) (Venezuela)
 - [We Are Diamond](https://wearediamond.net/) (Alemania)
@@ -1203,6 +1213,7 @@ Total: 536 channels from 43 countries
 - [Bloomberg QuickTake](https://www.bloomberg.com/Quicktake) (Estados Unidos)
 - [Bloomberg US](https://www.bloomberg.com/) (Estados Unidos)
 - [BOL News](https://www.bolnews.com/live/) (Pakistán)
+- [Botflix News Network (AI)](https://botflix.tv/watch/bnn) (Estados Unidos)
 - [C5N](https://www.c5n.com/vivo) (Argentina)
 - [Cadena 3 Argentina](https://www.cadena3.com/) (Argentina)
 - [Café la Posta](https://www.laposta.ec/) (Ecuador)
@@ -1422,6 +1433,7 @@ Total: 536 channels from 43 countries
 ### 📂 Relax
 
 - [Bob Ross (Todas las Temporadas)](https://www.youtube.com/channel/UCxcnsr1R5Ge_fbTu5ajt8DQ) (Unknown Country)
+- [Pleasant Programming - The Robot Meditation Channel (AI)](https://botflix.tv/watch/pleasant) (Estados Unidos)
 
 ### 📂 Religious
 
